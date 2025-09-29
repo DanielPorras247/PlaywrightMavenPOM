@@ -1,0 +1,9 @@
+14:52:14.887 INFO  AUTOMATION - setup master
+14:52:26.883 INFO  AUTOMATION - Navegando a la pagina
+14:52:29.015 INFO  AUTOMATION - Verificando pagina de Login
+14:52:29.142 INFO  AUTOMATION - tearDown Master
+14:52:29.459 INFO  AUTOMATION - setup master
+14:52:29.662 INFO  AUTOMATION - Navegando a la pagina
+14:52:31.599 INFO  AUTOMATION - Escribiento usuario, password y haciendo clic en el boton login
+14:52:34.773 INFO  AUTOMATION - Verificando mensaje de error
+14:52:34.784 INFO  AUTOMATION - tearDown Master
